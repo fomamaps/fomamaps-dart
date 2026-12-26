@@ -1,0 +1,10 @@
+name: fomamaps
+description: Client Dart et Flutter pour les tuiles et les itinéraires FomaMaps.
+version: 0.1.0
+repository: https://github.com/fomamaps/fomamaps-dart
+
+environment:
+  sdk: ^3.5.0
+
+dev_dependencies:
+  lints: ^5.0.0
